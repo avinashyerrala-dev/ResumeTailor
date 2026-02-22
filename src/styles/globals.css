@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-mist text-ink antialiased;
+}
+
+.bg-atmosphere {
+  background: radial-gradient(circle at top, rgba(47, 59, 112, 0.12), transparent 55%),
+    linear-gradient(120deg, rgba(179, 139, 77, 0.12), transparent 60%);
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur border border-white/60;
+}
